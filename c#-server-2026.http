@@ -1,0 +1,6 @@
+@c__server_2026_HostAddress = http://localhost:5227
+
+GET {{c__server_2026_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
