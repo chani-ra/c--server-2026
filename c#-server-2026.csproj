@@ -17,4 +17,8 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\c--SQL-2026\c#-SQL-2026\c#-SQL-2026.csproj" />
+  </ItemGroup>
+
 </Project>

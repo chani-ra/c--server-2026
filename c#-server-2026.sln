@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36804.6
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11605.240 stable
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "c#-service-2026", "c#-service-2026.csproj", "{29C572F9-DAD8-449B-826B-878C6EF8D482}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "c#-server-2026", "c#-server-2026.csproj", "{29C572F9-DAD8-449B-826B-878C6EF8D482}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "c#-SQL-2026", "..\c--SQL-2026\c#-SQL-2026\c#-SQL-2026.csproj", "{289B0776-5232-8D4A-7204-47AE021AAD97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C#-nRepository-2026", "..\C--newRepository-2026\C#-nRepository-2026\C#-nRepository-2026.csproj", "{2EC56417-68D1-5D89-A87D-49FC46F4F76D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "c#-service-2026", "..\c--service--2026\c#-service-2026.csproj", "{2E817015-37A2-B66D-6F19-745DB0671EA5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{29C572F9-DAD8-449B-826B-878C6EF8D482}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{29C572F9-DAD8-449B-826B-878C6EF8D482}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{29C572F9-DAD8-449B-826B-878C6EF8D482}.Release|Any CPU.Build.0 = Release|Any CPU
+		{289B0776-5232-8D4A-7204-47AE021AAD97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{289B0776-5232-8D4A-7204-47AE021AAD97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{289B0776-5232-8D4A-7204-47AE021AAD97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{289B0776-5232-8D4A-7204-47AE021AAD97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EC56417-68D1-5D89-A87D-49FC46F4F76D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EC56417-68D1-5D89-A87D-49FC46F4F76D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EC56417-68D1-5D89-A87D-49FC46F4F76D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EC56417-68D1-5D89-A87D-49FC46F4F76D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E817015-37A2-B66D-6F19-745DB0671EA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E817015-37A2-B66D-6F19-745DB0671EA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E817015-37A2-B66D-6F19-745DB0671EA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E817015-37A2-B66D-6F19-745DB0671EA5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
